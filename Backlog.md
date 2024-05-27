@@ -112,7 +112,7 @@ Visos techninės užduotys:
 * Pridėti mašinos važiavimo garsą
 * Pridėti nitro mygtuko pakeitimo funkciją nustatymuose
 * Pridėti skirtingą foninę muziką kiekvienam lygiui
-* Sukurti galimybę žaidimo metu (lygyje) pereiti į nustatymus
 * Sukurti ir panaudoti žaidimo pavadinimą
+* Sutvarkyti bug'ą, kai perėjus į trečią lygį automatiškai atsirakina ketvirtas
 * Sutvarkyti player (mašinos) hitbox'ą
 * Sutvarkyti šaudymo sistemą
