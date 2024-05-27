@@ -1,6 +1,6 @@
 Visos techninės užduotys:
 
-## 1 Sprintas
+**1 Sprintas**
 * Sujungti Godot su Github
 * Sukurti Godot projektą
 * Sukurti debesų modelį
@@ -19,7 +19,7 @@ Visos techninės užduotys:
 * Gauti sound effects
 * Pridėti foninę ir meniu muziką
 
-# 2 Sprintas
+**2 Sprintas**
 * Sukurti automobilio ginklą ir galimybę šaudyti
 * Sukurti garažo meniu
 * Sukurti garažo modelį
@@ -38,7 +38,7 @@ Visos techninės užduotys:
 * Pridėti pinigus į žaidimo žemėlapį
 * Įkelti foninę muziką į žaidimą
 
-## 3 Sprintas
+**3 Sprintas**
 * Nustatymų meniu sukurti garso meniu
 * Nustatymų meniu sukurti vaizdo meniu
 * Padaryti geresnį automobilio dizainą
@@ -56,7 +56,7 @@ Visos techninės užduotys:
 * Įdiegti ekrano perėjimo efektus
 * Žaidime sukurti muzikos išjungimo mygtuką
 
-## 4 Sprintas
+**4 Sprintas**
 * Atskirti muzikos ir garso efektų mygtukus
 * Implementuoti vizualiai matomus mašinos patobulinimus
 * Nustatymų meniu sukurti valdymo meniu
@@ -74,7 +74,7 @@ Visos techninės užduotys:
 * Sutvarkyti lygių scenas
 * Įdiegti ekrano perėjimo efektus
 
-## 5 Sprintas
+**5 Sprintas**
 * Lygio pasirinkimo meniu reikia pridėti foninę muziką
 * Nustatymų menių pridėti foninę muziką
 * Nustatymų menių pridėti foną
@@ -100,4 +100,4 @@ Visos techninės užduotys:
 * Sutvarkyti visų menių šriftą
 * Sutvarkyti, kad ginklas taikytųsi tik kai priešas matomas
 
-## 6 Sprintas
+**6 Sprintas**
