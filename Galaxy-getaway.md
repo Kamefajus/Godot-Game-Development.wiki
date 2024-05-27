@@ -1,0 +1,120 @@
+# Sveiki atvykę į mūsų sukurto žaidimo "Galaxy getaway" wiki!
+
+***
+
+
+ ![Saules_dievas](https://github.com/Kamefajus/Godot-Game-Development/assets/161035752/ec1eeb96-545c-47d0-91ed-cf74571db54a)
+
+
+## Komandos Saulės dievai nariai: 
+***
+* Eidvilas Markevičius — pagrindinis programuotojas
+* Airidas Stoškus — Garso dizaineris, programuotojas
+* Markas Samuolis — Lygių dizaineris, programuotojas
+* Vilius Diglys — Grafikos dizaineris, programuotojas
+
+
+## Projekto aprašymas
+
+
+***
+
+Galaxy getaway - tai 2D žaidimas, skirtas vienam žaidėjui. Žaidimo tikslas yra pereiti visus lygius, siekiant surinkti kuo daugiau pinigų ir pasiekti lygio galą. Pinigai naudojami patobulinti savo žaidėjo modelį, taip palengvinant kovą iki lygio pabaigos. Žaidimas yra skirtas Windows operacinėms sistemoms.
+
+
+
+## Techninis aprašymas
+
+
+***
+
+Žaidimui realizuoti buvo naudotas atvirojo kodo žaidimų kūrimo variklis „Godot“. Projekto užduočių valdymui naudota „Jira“ aplinka,o bedravimui  tarp komandos narių „Discord“ platforma.
+
+
+Pagrindinis projekto techninis reikalavimas - sukurti pilnai veikiantį 2D žaidimą, kuriame žaidėjas galėtų pasiektį visų lygių pabaigą, tobulindamas savo automobilį. Pagrindinės įgyvendintos užduotys:
+
+
+* Suprogramuota žaidėjo šaudymo sistema
+* Suprogramuotas priešų elgėsys
+* Sukurtas pagrindinis veikėjas ir priešų dizainai
+* Sukurti lygių dizainai
+* Padaryta sistema, kad išsaugotų ir rodytų surinktus pinigus
+* Sukurta automobilio kuro sistema
+* t.t..
+
+
+
+## Architektūra
+
+
+***
+
+
+
+
+## Testavimas
+
+***
+![Testavimas](https://github.com/Kamefajus/Godot-Game-Development/assets/161035752/d2d5f362-0f43-4f33-999e-a6d935222a9d)
+
+
+## Vartotojo dokumentacija
+
+
+Atsidarius žaidimą, matomas pagrindinis meniu.
+
+
+![image](https://github.com/Kamefajus/Godot-Game-Development/assets/161035752/9d1ad8e3-ffd3-4f04-bfa1-c4b722c5cb2b)
+
+
+Matome 6 mygtukus:
+
+* Play - paspaudus atsidaro lygių pasirinkimo meniu.
+* Upgrades - paspaudus atsidaro meniu kuriame galime patobulinti automobilį.
+* Settings - paspaudus atsidaro nustatymų meniu kuriame galime koreguoti žaidimą pagal savo poreikį.
+* Story - paspaudus atsidaro langas, kuriame galime sužinoti žaidimo istoriją.
+* Exit - paspaudus žaidimas išjungiamas.
+* Music - paspaudus muzika išjungiama/grojama.
+
+### Paspaudus Play matomas toks vaizdas:
+
+![image](https://github.com/Kamefajus/Godot-Game-Development/assets/161035752/61de373d-8189-42b0-8610-dea70010bc52)
+
+
+Šiame lange galime pasirinkti lygį arba grįžti atgal į pagrindinį meniu.
+
+
+### Pasirinkus eiti į lygį, atidaroma žaidimo scena:
+
+ 
+![image](https://github.com/Kamefajus/Godot-Game-Development/assets/161035752/3f127806-6a47-470e-b7b3-e63489f96108)
+
+### Visuose lygiuose galima:
+
+Paspaudus Esc klavišą sustabdyti žaidimą
+
+### Žaidėjo veikėjas:
+
+juda naudojant A ir D klavišus,
+gali naudoti Nitro su Shift klavišu.
+gali šaudyti iš ginklo su Space klavišu
+
+
+
+## Pagrindinės žaidimo taisyklės
+
+
+***
+
+* Automobilis lygyje gali judėti pirmyn ir atgal
+
+* Automobilis turi nustytą gyvybių skaičių (HP), jei išnaudojamos visas gyvybės veikėjas numiršta ir lygis pradedamas iš naujo
+
+* Priešai puola veikėją ir suteikia žalą
+
+* Automobilio kuro lygiui pasiekus 0% žaidimas pasibaigia ir lygį reikia kartoti iš naujo
+
+* Perėjus lygį rodomas Level Completed! langas, kuriame rodoma lentelė, kurioje galime pasirinkti keliauti į kitą lygį ar į pagrindinį meniu. Taip pat galime restartuoti tą patį lygį ar išjungti žaidimą
+
+![image](https://github.com/Kamefajus/Godot-Game-Development/assets/161035752/6da005ff-9e6c-40bc-8663-7ad5200a2269)
+
