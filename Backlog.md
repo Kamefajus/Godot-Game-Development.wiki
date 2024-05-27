@@ -101,3 +101,18 @@ Visos techninės užduotys:
 * Sutvarkyti, kad ginklas taikytųsi tik kai priešas matomas
 
 **6 Sprintas**
+* Exportinti žaidimą „Windows“ sistemai
+* Garaže pridėti foninę muziką
+* Nusipirkus šarvus, uždėti juos ant mašinos
+* Padaryti, kad išjungus žaidimą išsisaugotų garso nustatymai
+* Padaryti, kad visi priešai tūrėtų mirties garsą
+* Pakeisti priešo mirties garsą
+* Patobulinimo reikšmėms sukurti progreso stulpelius
+* Pridėti kito priešo modelį vėlesniuose lygiuose
+* Pridėti mašinos važiavimo garsą
+* Pridėti nitro mygtuko pakeitimo funkciją nustatymuose
+* Pridėti skirtingą foninę muziką kiekvienam lygiui
+* Sukurti galimybę žaidimo metu (lygyje) pereiti į nustatymus
+* Sukurti ir panaudoti žaidimo pavadinimą
+* Sutvarkyti player (mašinos) hitbox'ą
+* Sutvarkyti šaudymo sistemą
