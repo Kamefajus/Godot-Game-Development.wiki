@@ -43,7 +43,7 @@ Pagrindinis projekto techninis reikalavimas - sukurti pilnai veikiantį 2D žaid
 * t.t..
 
 
-
+Pilnas ir išsamus techninių užduočių sąrašas(backlog) [čia](https://github.com/Kamefajus/Godot-Game-Development/wiki/Backlog).
 ## Architektūra
 
 
