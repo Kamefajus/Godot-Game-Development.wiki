@@ -49,7 +49,7 @@ Pagrindinis projekto techninis reikalavimas - sukurti pilnai veikiantį 2D žaid
 
 ***
 
-
+Paleidus žaidimą, yra sukuriami du objektai: žaidėjas ir pasaulis. Kadangi įvairūs objektai yra sukuriami ir ištrinami programos vykdymo eigoje, globalių kintamųjų klasė yra žaidimo informacijos saugykla, kurią galima pasiekti iš bet kurio objekto. Globalių kintamųjų klasėje saugoma informacija apie žaidėjo surinktus pinigus, kuro sanaudas ir žaidėjo amuniciją bei gyvybės taškus. Šioje klasėje taip pat yra metodai, skirti žaidėjo taškų saugojimui į diską ir užkrovimui iš disko. Pagrindinio meniu klasė atvaizduoja mygtukus, skirtus uždaryti programą arba pradėti žaidimą. Paspaudus mygtuką pradėti žaidimą, yra inicializuojama lygio pasirinkimo klasė, kuri atvaizduoja pasirinkimo meniu. Jame paspaudus ant atitinkamo lygio mygtuko, globalių kintamųjų klasėje yra išsaugoma, kuri lygį reikia užkrauti. Taip pat yra vykdoma žaidėjo savybių gerinimo klasė. Ši klasė atvaizduoja meniu, kuriame rodoma, kokias savybes galima gerinti, kas ir kiek procentų yra pagerinta. Pasirinkus atitinkamą pagerinimo mygtuką, globalių kintamųjų klasėje pasirinkimas išsaugomas. Paspaudus mygtuką pradėti lygį, yra vykdoma atitinkamo lygio klasė. Lygyje yra žaidėjo, priešų ir kiti objektai. Žaidėjo klasėje yra aprašyta logika, atsakinga už judėjimą, žaidėjo savybes, gyvybės taškų praradimo logiką. Šaudymo logika aprašyta ginklo klasėje. Priešo klasėje aprašyta žaidėjo sekimo logika. Žaidėjui pasiekus lygio galą yra kviečiamas globalių kintamųjų klasės metodas, skirtas išsaugoti žaidėjo taškus. Taip pat inicializuojama „lygio pabaigos“ klasė, po to atrakinimas naujas lygis.
 
 
 ## Testavimas
